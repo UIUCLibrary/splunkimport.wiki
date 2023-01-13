@@ -7,3 +7,5 @@ The app runs on a schedule, running the 5th of each month. The afore mentioned c
 Splunk can only hold data for 180 days at most so this is necessary to have historical reporting.
 
 There is a package pwd on this project, as it is needed in order to run a package with connection string(s) as a job. 
+
+There is no automated way to manage source control w Tableau, so I uploaded a copy of the workbook to this repo.
